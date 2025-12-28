@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+
+    <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="left">
+            <button class="logo icon-holder">
+                <i class="logo fa-brands fa-spotify"></i>
+            </button>
+            <div class="search">
+                <button class="icon-holder home-holder"> <i class="fa-solid fa-house"></i> </button>
+                <div class="search-input">
+                    <label class="i-item" for="ss"> <i class="fa-solid fa-magnifying-glass"></i> </label>
+                    <input type="search" name="searchSong" id="ss" placeholder="What do you want to play?">
+                    <div class="browse-holder">
+                        <button class="icon-holder browse-btn">
+                            <i class="fa-solid fa-folder"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="right">
+            <div class="first">
+                <button class="btn">Premium</button>
+                <button class="btn">Support</button>
+                <button class="btn">Download</button>
+            </div>
+            <div class="divider"></div>
+            <div class="second">
+                <button class="install btn">
+                    <span class="install-icon i-item"> <i class="fa-solid fa-download"></i> </span>
+                    <span class="install-text">Install App</span>
+                </button>
+                <div class="account">
+                    <button class="sign-up btn">Sign up</button>
+                    <button class="log-in btn"> <span> Log in </span> </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+
+    <main>
+        <section class="main-left">
+            <div class="library">
+                <div class="heading">
+                    <h3>Your Library</h3>
+                    <button class="icon-holder plus-icon">
+                        <i class="plus-icon-i fa-solid fa-plus"></i>
+                    </button>
+                </div>
+                
+                <div class="card card1">
+                    <div class="intro">Create your first playlist</div>
+                    <p>It's easy,we'll help you</p>
+                    <button class="main-left-card-btn"><span>Create playlist</span></button>
+                </div>
+                <div class="card card2">
+                    <div class="intro">Let's find some podcast to follow</div>
+                    <p>we'll keep you updated on new episodes</p>
+                    <button class="main-left-card-btn"><span>Browse podcasts</span></button>
+                </div>
+            </div>
+            <div class="left-end">
+                <div class="services">
+                    <span><a href="">Legal</a></span>
+                    <span><a href="">Safety & Privacy Center</a></span>
+                    <span><a href="">Privacy Policy</a></span>
+                    <span><a href="">Coockies</a></span>
+                    <span><a href="">About Ads</a></span>
+                    <span><a href="">Accessibility</a></span>
+                </div>
+                <div class="coockies">coockies</div>
+                <button class="select-language icon-holder">
+                    <i class="fa-solid fa-globe"></i>
+                    <div class="language">English</div>
+                </button>
+            </div>
+        </section>
+
+        <section class="main-right">
+            <div class="section-container">
+
+                <div class="right-section s1">
+                    <div class="heading">
+                        <h2> <a class="color-white" href=""> Trending songs </a> </h2>
+                        <span> <a class="color-var" href=""> Show all </a> </span>
+                    </div>
+                    <div class="right-section-card-container">
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card2">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="2" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card3">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+
+                            <div class="play-icon"><i id="3" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card4">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="4" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="rscc-card rscc-card5">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="5" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card6">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="6" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="rscc-card rscc-card7">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="7" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card8">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="8" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="rscc-card rscc-card9">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="9" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card10">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="10" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="right-section s2">
+                    <div class="heading">
+                        <h2> <a class="color-white" href=""> Popular artists </a> </h2>
+                        <span> <a class="color-var" href=""> Show all </a> </span>
+                    </div>
+                    <div class="right-section-card-container">
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/artist1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Pritam
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a class="no-hover-effect" href="">Artist</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/artist2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                A.R. Rahman
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a class="no-hover-effect" href="">Artist</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/artist1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Pritam
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a class="no-hover-effect" href="">Artist</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/artist2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                A.R. Rahman
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a class="no-hover-effect" href="">Artist</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/artist1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Pritam
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a class="no-hover-effect" href="">Artist</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/artist2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                A.R. Rahman
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a class="no-hover-effect" href="">Artist</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/artist1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Pritam
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a class="no-hover-effect" href="">Artist</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/artist2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                A.R. Rahman
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a class="no-hover-effect" href="">Artist</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+                
+                <div class="right-section s3">
+                    <div class="heading">
+                        <h2> <a class="color-white" href=""> Popular albums and singles </a> </h2>
+                        <span> <a class="color-var" href=""> Show all </a> </span>
+                    </div>
+                    <div class="right-section-card-container">
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                
+                <div class="right-section s4">
+                    <div class="heading">
+                        <h2> <a class="color-white" href=""> Popular radio </a> </h2>
+                        <span> <a class="color-var" href=""> Show all </a> </span>
+                    </div>
+                    <div class="right-section-card-container">
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                
+                <div class="right-section s5">
+                    <div class="heading">
+                        <h2> <a class="color-white" href=""> Featured Charts </a> </h2>
+                        <span> <a class="color-var" href=""> Show all </a> </span>
+                    </div>
+                    <div class="right-section-card-container">
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image1.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                Ishq Jalakar - Karvan
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Shashwat Sachdev</a>, 
+                                        <a href="">Shahzad Ali</a>, 
+                                        <a href="">Subhadeep Das Chowdhury</a>, 
+                                        <a href="">Armaan Khan</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rscc-card rscc-card1">
+                            <div class="img">
+                                <img src="./img/image2.png" alt="image" width="154px">
+                            </div>
+                            <div class="play-icon"><i id="1" class="play-music fa-solid fa-play"></i></div>
+
+                            <div class="title">
+                                FA9LA
+                            </div>
+                            <div class="singers">
+                                <div class="custom-ellipsis">
+                                    <p>
+                                        <a href="">Fipperachi</a> 
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div class="footer">
+                    <footer>
+                        <div class="first-part">
+                            <div class="company footer-columns">
+                                <h3>Company</h3>
+                                <span> <a href="">About</a> </span>
+                                <span> <a href="">Jobs</a> </span>
+                                <span> <a href="">For the Record</a> </span>
+                            </div>
+                            
+                            <div class="communities footer-columns">
+                                <h3>Communities</h3>
+                                <span> <a href="">For Artists</a> </span>
+                                <span> <a href="">Developers</a> </span>
+                                <span> <a href="">Advertising</a> </span>
+                                <span> <a href="">Investors</a> </span>
+                                <span> <a href="">Vendors</a> </span>
+                            </div>
+                            
+                            <div class="useful-links footer-columns">
+                                <h3>Useful links</h3>
+                                <span> <a href="">Support</a> </span>
+                                <span> <a href="">Free Mobile App</a> </span>
+                                <span> <a href="">Popular by Country</a> </span>
+                                <span> <a href="">Inport your music</a> </span>
+                            </div>
+                            
+                            <div class="spotify-plans footer-columns">
+                                <h3>Spotify Plans</h3>
+                                <span> <a href="">Premium Lite</a> </span>
+                                <span> <a href="">Premium Standard</a> </span>
+                                <span> <a href="">Premium Platinum</a> </span>
+                                <span> <a href="">Premium Student</a> </span>
+                                <span> <a href="">Spotify Free</a> </span>
+                            </div>
+                            
+                            <div class="social-media">
+                                <div class="sm-icon-holder">
+                                    <a href=""> <img class="invert" src="./img/insta.svg" alt="insta"> </a>
+                                    <a href=""> <img class="invert" src="./img/x.svg" alt="x"> </a>
+                                    <a href=""> <img class="invert" src="./img/fb.svg" alt="facebook"> </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="second-part">
+                            <p>© 2025 Spotify AB</p>        
+                        </div>
+                    </footer>
+
+                </div>
+                
+            </div>
+            
+
+        </section>
+        
+    </main>
+    <section class="page-end">
+        <div class="song-detail">
+            <div class="song-image" id="current-song-image">
+                <img src="./img/image1.png" alt="">
+            </div>
+            <div class="sd">
+                <h4>Guitar Song</h4>
+                <p>song 1 description</p>
+            </div>
+        </div>
+        <div class="control-bar">
+            <div class="controls">
+                <div class="shuffle"><i id="shuffle" class="i-hover fa-solid fa-shuffle"></i></div>
+                <div class="prev"><i id="backward" class="i-hover fa-solid fa-backward"></i></div>
+                <div class="play-pause"><i id="play-pause" class="fa-solid fa-play"></i></div>
+                <div class="next"><i id="forward" class="i-hover fa-solid fa-forward"></i></div>
+                <div class="loop"><i  id="loop" class="i-hover fa-solid fa-repeat"></i></div>
+            </div>
+            <div class="bar">
+                <input type="range" name="progress-bar" id="progress-bar" value="0" >
+            </div>            
+        </div>
+        <div class="faltu"></div>
+    </section>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
